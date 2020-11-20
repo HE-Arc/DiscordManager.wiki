@@ -1,1 +1,1 @@
-Welcome to the DiscordManager wiki!
+* Maquettes [ici](maquette)
