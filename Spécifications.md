@@ -23,7 +23,6 @@
 * Affichage des rôles utilisateur du serveur dans l'onglet "Rôles"
   * Sélection de N rôles et pouvoir effectuer les actions suivantes (changer les droits accordés aux rôles, supprimer les rôles)
 
-![](https://i.imgur.com/FYgYxDP.png)
 ![](https://i.imgur.com/SU5AtjL.png)
 ![](https://i.imgur.com/PwXQ7MV.png)
 ![](https://i.imgur.com/R76clFI.png)
